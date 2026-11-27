@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Mark Dahuya is a general virtual assistant for busy owners and small teams: inbox and calendar, travel, customer support, social media and light bookkeeping.">
+<title>Mark Dahuya | Virtual Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F2F5F9;--surface:#fff;--ink:#14233B;--muted:#53627A;--line:#D3DBE6;--accent:#1B6B57;--accent-ink:#fff;
+--b1:#DCE8FA;--b2:#D6F0E6;--b3:#FBE9C6;--b4:#F8DDE3;--b5:#E4DDF6;
+--ui:'Schibsted Grotesk','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;--body:'Literata',Georgia,'Times New Roman',serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0E1626;--surface:#16223A;--ink:#EAF0FA;--muted:#A7B4CB;--line:#2A3957;--accent:#5CCBA8;--accent-ink:#06241B;
+--b1:#1F3358;--b2:#1A4137;--b3:#4A3E1C;--b4:#4A2733;--b5:#33295A}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0E1626;--surface:#16223A;--ink:#EAF0FA;--muted:#A7B4CB;--line:#2A3957;--accent:#5CCBA8;--accent-ink:#06241B;
+--b1:#1F3358;--b2:#1A4137;--b3:#4A3E1C;--b4:#4A2733;--b5:#33295A}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.1rem;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2rem)}
+h1,h2,h3{font-family:var(--ui);margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(2.3rem,6vw,4.2rem);line-height:1.04;font-weight:800;max-width:18ch}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);font-weight:800;line-height:1.15}
+h3{font-size:1.2rem;font-weight:600;line-height:1.25}
+p{margin:0 0 1rem}
+.muted{color:var(--muted)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.3rem 0;font-family:var(--ui)}
+.top b{font-size:1.1rem}
+.top nav{display:flex;gap:1.4rem;font-size:.98rem}
+.top nav a{text-decoration:none;color:var(--muted)}
+.top nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.hero{padding:clamp(1.8rem,5vw,3.5rem) 0 1rem}
+.lede{font-size:1.25rem;max-width:58ch;color:var(--muted);margin-top:1.3rem}
+.btn{display:inline-block;margin-top:.6rem;font-family:var(--ui);font-weight:600;background:var(--accent);color:var(--accent-ink);text-decoration:none;padding:.8rem 1.3rem;border-radius:10px}
+.btn:hover{filter:brightness(1.08)}
+
+.week{margin-top:2.4rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem}
+.week-cap{font-family:var(--ui);font-size:.92rem;color:var(--muted);margin:.2rem 0 .9rem}
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.6rem}
+.day h3{font-size:.95rem;margin-bottom:.45rem}
+.blk{border-radius:8px;padding:.5rem .65rem;margin-bottom:.45rem;font-family:var(--ui);font-size:.9rem;line-height:1.3}
+.blk small{display:block;color:var(--muted);font-size:.8rem}
+.b1{background:var(--b1)}.b2{background:var(--b2)}.b3{background:var(--b3)}.b4{background:var(--b4)}.b5{background:var(--b5)}
+
+section{padding:clamp(2.6rem,6vw,4.2rem) 0 0}
+.head{max-width:60ch;margin-bottom:1.4rem}
+.group{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(1rem,4vw,3rem);padding:1.5rem 0;border-top:1px solid var(--line)}
+.group ul{margin:0;padding-left:1.2rem}
+.group li{margin-bottom:.35rem}
+.exp{border-top:1px solid var(--line);padding:1.4rem 0;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(1rem,4vw,3rem)}
+.exp p{margin:0}
+.contact{padding-bottom:clamp(3rem,7vw,5rem)}
+.mail{display:inline-block;font-family:var(--ui);font-weight:800;font-size:clamp(1.3rem,4.6vw,2.4rem);color:var(--accent);text-underline-offset:6px;margin:.4rem 0 1rem;overflow-wrap:anywhere}
+.foot{border-top:1px solid var(--line);padding:1.3rem 0;font-family:var(--ui);font-size:.9rem;color:var(--muted)}
+@media(max-width:860px){.days{grid-template-columns:1fr}.group,.exp{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><b>Mark Dahuya</b>
+<nav aria-label="Sections"><a href="#services">Services</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></header>
+
+<main>
+<div class="hero">
+<h1>A virtual assistant who keeps your week running.</h1>
+<p class="lede">I’m Mark Dahuya, a general virtual assistant for busy owners and small teams. I handle the inbox, calendar, travel, customer follow-ups, social media and simple bookkeeping, so you can focus on the work only you can do.</p>
+<a class="btn" href="#contact">Email me</a>
+
+<div class="week" role="group" aria-label="Sample week">
+<p class="week-cap">A sample week of support (illustration)</p>
+<div class="days">
+<div class="day"><h3>Mon</h3><div class="blk b1">Inbox sorted, urgent items flagged<small>Morning</small></div><div class="blk b2">Week’s calendar confirmed<small>Midday</small></div></div>
+<div class="day"><h3>Tue</h3><div class="blk b3">Flights and hotel booked<small>Morning</small></div><div class="blk b4">Client follow-ups sent<small>Afternoon</small></div></div>
+<div class="day"><h3>Wed</h3><div class="blk b5">Posts scheduled on Facebook and Instagram<small>Morning</small></div><div class="blk b1">Meeting notes written up<small>Afternoon</small></div></div>
+<div class="day"><h3>Thu</h3><div class="blk b2">Invoices and expenses logged<small>Morning</small></div><div class="blk b3">Vendor options compared<small>Afternoon</small></div></div>
+<div class="day"><h3>Fri</h3><div class="blk b4">Spreadsheet cleaned, simple report sent<small>Morning</small></div><div class="blk b5">Next week’s tasks planned<small>Afternoon</small></div></div>
+</div></div>
+</div>
+
+<section id="services">
+<div class="head"><h2>What I can take off your plate</h2><p class="muted">Most clients need only a few of these. Tell me which ones matter most and we’ll start there.</p></div>
+
+<div class="group"><h3>Admin and organization</h3><ul>
+<li>Email and inbox management (sorting, drafting replies, flagging urgent items)</li>
+<li>Calendar management, scheduling and appointment booking</li>
+<li>Data entry, file organization and document formatting (Google Workspace, Microsoft Office)</li>
+<li>Travel and meeting arrangements</li>
+<li>Basic research, such as finding vendors, comparing options and compiling lists</li></ul></div>
+
+<div class="group"><h3>Customer and communication</h3><ul>
+<li>Customer support by email or chat, and follow-ups with leads or clients</li>
+<li>Professional writing: emails, short reports, meeting notes and summaries</li>
+<li>Phone and video call handling, if the client needs it</li></ul></div>
+
+<div class="group"><h3>Light business support</h3><ul>
+<li>Spreadsheets with formulas, simple reports and data cleanup</li>
+<li>Invoicing, expense tracking and basic bookkeeping</li>
+<li>Social media scheduling and basic content posting</li>
+<li>Simple design in Canva, such as flyers and social graphics</li></ul></div>
+
+<div class="group"><h3>Tools and tech</h3><ul>
+<li>Project and task tools such as Trello, Asana, Notion or ClickUp</li>
+<li>Communication tools such as Slack, Zoom, Google Meet and Microsoft Teams</li>
+<li>Password managers and file sharing</li>
+<li>AI tools such as ChatGPT or Claude for drafting, summarizing and research</li>
+<li>Simple automations such as Zapier or Make for repeated tasks</li></ul></div>
+
+<div class="group"><h3>How I work</h3><ul>
+<li>Reliability and meeting deadlines</li>
+<li>Clear written communication</li>
+<li>Attention to detail</li>
+<li>Confidentiality with client information</li>
+<li>Working independently across time zones</li></ul></div>
+</section>
+
+<section id="experience">
+<div class="head"><h2>Where I’ve done this work</h2></div>
+<div class="exp"><h3>Concentrix</h3><p>Social media management and work with Meta advertisers, supporting businesses that advertise on Facebook and Instagram.</p></div>
+<div class="exp"><h3>CWT</h3><p>Travel management for clients using a GDS (global distribution system), plus work on an insurance account where client information had to be handled carefully.</p></div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Tell me what’s piling up</h2>
+<p class="muted" style="margin-top:.7rem;max-width:58ch">Send a few lines about your business and the tasks that take too much of your time. I’ll suggest where to start.</p>
+<a class="mail" href="mailto:markjezer.dahuya@outlook.com?subject=Virtual%20assistant%20inquiry">markjezer.dahuya@outlook.com</a>
+</section>
+</main>
+<footer class="foot">Mark Dahuya. Virtual assistant for busy owners and small teams.</footer>
+</div>
+</body>
+</html>
