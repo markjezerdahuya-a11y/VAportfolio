@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Mark Dahuya is a general virtual assistant for busy owners and small teams: inbox and calendar, travel, customer support, social media and light bookkeeping.">
-<title>Mark Dahuya | Virtual Assistant</title>
+<meta name="description" content="Mark Jezer Dahuya is a general virtual assistant for busy owners and small teams: inbox and calendar, travel, customer support, social media and light bookkeeping.">
+<title>Mark Jezer Dahuya | Virtual Assistant</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Literata:opsz,wght@7..72,400;7..72,600&family=Rubik:wght@800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#F2F5F9;--surface:#fff;--ink:#14233B;--muted:#53627A;--line:#D3DBE6;--accent:#1B6B57;--accent-ink:#fff;
+:root{color-scheme:light;--bg:#F2F5F9;--surface:#fff;--ink:#14233B;--muted:#53627A;--line:#D3DBE6;--accent:#14233B;--accent-ink:#fff;--y:#FFD23F;
 --b1:#DCE8FA;--b2:#D6F0E6;--b3:#FBE9C6;--b4:#F8DDE3;--b5:#E4DDF6;
 --ui:'Schibsted Grotesk','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;--body:'Literata',Georgia,'Times New Roman',serif}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0E1626;--surface:#16223A;--ink:#EAF0FA;--muted:#A7B4CB;--line:#2A3957;--accent:#5CCBA8;--accent-ink:#06241B;
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0E1626;--surface:#16223A;--ink:#EAF0FA;--muted:#A7B4CB;--line:#2A3957;--accent:#FFD23F;--accent-ink:#14233B;
 --b1:#1F3358;--b2:#1A4137;--b3:#4A3E1C;--b4:#4A2733;--b5:#33295A}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#0E1626;--surface:#16223A;--ink:#EAF0FA;--muted:#A7B4CB;--line:#2A3957;--accent:#5CCBA8;--accent-ink:#06241B;
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0E1626;--surface:#16223A;--ink:#EAF0FA;--muted:#A7B4CB;--line:#2A3957;--accent:#FFD23F;--accent-ink:#14233B;
 --b1:#1F3358;--b2:#1A4137;--b3:#4A3E1C;--b4:#4A2733;--b5:#33295A}
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
@@ -36,9 +36,17 @@ p{margin:0 0 1rem}
 .top nav a{text-decoration:none;color:var(--muted)}
 .top nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 .hero{padding:clamp(1.8rem,5vw,3.5rem) 0 1rem}
-.lede{font-size:1.25rem;max-width:58ch;color:var(--muted);margin-top:1.3rem}
-.btn{display:inline-block;margin-top:.6rem;font-family:var(--ui);font-weight:600;background:var(--accent);color:var(--accent-ink);text-decoration:none;padding:.8rem 1.3rem;border-radius:10px}
-.btn:hover{filter:brightness(1.08)}
+.lede{font-size:1.15rem;max-width:52ch;color:var(--muted);margin-top:1.4rem}
+.intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(1rem,4vw,3rem);align-items:center}
+.intro h1{max-width:none;font-weight:800;line-height:.9}
+.hi{display:block;font-family:var(--ui);font-weight:800;font-size:clamp(1.4rem,3.2vw,2.1rem);color:var(--muted);letter-spacing:-.01em;margin-bottom:.3rem}
+.nm{display:block;font-family:'Rubik','Arial Black',var(--ui);font-weight:800;font-size:clamp(3.6rem,12vw,8rem);letter-spacing:-.035em;text-transform:uppercase}
+.tag{display:inline-block;margin-top:1.1rem;background:var(--y);color:#14233B;font-family:var(--ui);font-weight:800;font-size:clamp(.85rem,2vw,1rem);text-transform:uppercase;padding:.4rem .8rem;border-radius:4px}
+.btns{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{display:inline-block;font-family:var(--ui);font-weight:600;font-size:.95rem;background:var(--accent);color:var(--accent-ink);text-decoration:none;padding:.65rem 1.3rem;border-radius:8px}
+.btn:hover{filter:brightness(1.15)}
+.panel{background:var(--y);border-radius:28px;min-height:clamp(300px,42vw,460px);display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.panel img{display:block;max-width:100%;max-height:clamp(300px,42vw,460px);object-fit:contain}
 
 .week{margin-top:2.4rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem}
 .week-cap{font-family:var(--ui);font-size:.92rem;color:var(--muted);margin:.2rem 0 .9rem}
@@ -58,20 +66,27 @@ section{padding:clamp(2.6rem,6vw,4.2rem) 0 0}
 .contact{padding-bottom:clamp(3rem,7vw,5rem)}
 .mail{display:inline-block;font-family:var(--ui);font-weight:800;font-size:clamp(1.3rem,4.6vw,2.4rem);color:var(--accent);text-underline-offset:6px;margin:.4rem 0 1rem;overflow-wrap:anywhere}
 .foot{border-top:1px solid var(--line);padding:1.3rem 0;font-family:var(--ui);font-size:.9rem;color:var(--muted)}
-@media(max-width:860px){.days{grid-template-columns:1fr}.group,.exp{grid-template-columns:1fr}}
+@media(max-width:860px){.intro{grid-template-columns:1fr}.days{grid-template-columns:1fr}.group,.exp{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header class="top"><b>Mark Dahuya</b>
-<nav aria-label="Sections"><a href="#services">Services</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></header>
+<header class="top"><b>Mark Jezer Dahuya</b>
+<nav aria-label="Sections"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 
 <main>
 <div class="hero">
-<h1>A virtual assistant who keeps your week running.</h1>
-<p class="lede">I’m Mark Dahuya, a general virtual assistant for busy owners and small teams. I handle the inbox, calendar, travel, customer follow-ups, social media and simple bookkeeping, so you can focus on the work only you can do.</p>
-<a class="btn" href="#contact">Email me</a>
+<div class="intro">
+<div>
+<h1><span class="hi">hi i’m</span><span class="nm">Jezer</span></h1>
+<span class="tag">Virtual assistant</span>
+<p class="lede">I help busy owners and small teams with their inbox, calendar, travel, customer follow-ups, social media and simple bookkeeping.</p>
+<div class="btns"><a class="btn" href="#about">About me</a><a class="btn" href="#contact">Contact</a></div>
+</div>
+<!-- Photo: export your cutout as mark.png, upload it next to index.html -->
+<div class="panel"><img src="mark.png" alt="Mark Jezer Dahuya" onerror="this.remove()"></div>
+</div>
 
 <div class="week" role="group" aria-label="Sample week">
 <p class="week-cap">A sample week of support (illustration)</p>
@@ -120,22 +135,19 @@ section{padding:clamp(2.6rem,6vw,4.2rem) 0 0}
 <li>Working independently across time zones</li></ul></div>
 </section>
 
-<section id="experience">
-<div class="head"><h2>Professional Summary</h2></div>
+<section id="about">
+<div class="head"><h2>About me</h2><p class="muted">I’ve done this kind of work in these roles.</p></div>
 <div class="exp"><h3>Concentrix</h3><p>Social media management and work with Meta advertisers, supporting businesses that advertise on Facebook and Instagram.</p></div>
-<div class="exp"><h3>CWT (Business Travel Management)</h3><p>Trave management for clients by booking flights, hotels, and ground transport for businesses, government agencies, and NGOs, while also organizing conferences and events, offering travel technology for policy compliance, 
-  traveler safety, and price optimization, and providing select leisure options such as flights, packages, car rentals, and visas.</p></div>
-<div class="exp"><h3>BPO Company</h3><p>I have over eight years of experience in BPO and call center operations, and for the past several years I work on data reporting and dashboard creating. I use Microsoft Excel, Google Sheets, Power BI, and 
-  Tableau to analyze quality and performance data, build weekly and monthly reports, and calculate KPIs for evaluators.</p></div>
+<div class="exp"><h3>CWT</h3><p>Travel management for clients using a GDS (global distribution system), plus work on an insurance account where client information had to be handled carefully.</p></div>
 </section>
 
 <section id="contact" class="contact">
 <h2>Tell me what’s piling up</h2>
 <p class="muted" style="margin-top:.7rem;max-width:58ch">Send a few lines about your business and the tasks that take too much of your time. I’ll suggest where to start.</p>
-<a class="mail" href="mailto:markjezer.dahuya@gmail.com?subject=Virtual%20assistant%20inquiry">markjezer.dahuya@gmail.com</a>
+<a class="mail" href="mailto:markjezer.dahuya@outlook.com?subject=Virtual%20assistant%20inquiry">markjezer.dahuya@outlook.com</a>
 </section>
 </main>
-<footer class="foot">Mark Dahuya. Virtual assistant for busy owners and small teams.</footer>
+<footer class="foot">Mark Jezer Dahuya. Virtual assistant for busy owners and small teams.</footer>
 </div>
 </body>
 </html>
